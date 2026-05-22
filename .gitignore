@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+.Rhistory
+.Rproj.user/
+.idea/
+.ipynb_checkpoints/
+*.numbers

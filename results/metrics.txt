@@ -1,0 +1,9 @@
+Linear regression baseline
+Dataset rows: 2457
+Feature columns after one-hot encoding: 326
+Test size: 20%
+Random state: 42
+
+Mean absolute error: 4.1296
+Root mean squared error: 8.2858
+R-squared: 0.6661
